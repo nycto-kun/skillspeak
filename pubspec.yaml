@@ -1,0 +1,36 @@
+name: skillspeak
+description: A cross-platform speech analysis application
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  provider: ^6.1.1
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+  file_picker: ^8.0.0
+  path: ^1.8.3
+  permission_handler: ^11.0.1
+  record: ^4.4.0
+  just_audio: ^0.9.35
+  audio_session: ^0.1.22
+  intl: ^0.18.1
+  audioplayers: ^5.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
